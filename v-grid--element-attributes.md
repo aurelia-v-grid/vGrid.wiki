@@ -1,6 +1,6 @@
 #### All attribute for ```<v-grid>```
 see bottom for more information
-* **v-current-entity.bind**
+* **[v-current-entity.bind](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-current-entitybind)**
 * **v-collection.bind**
 * **v-grid-context**
 * **v-row-height**
