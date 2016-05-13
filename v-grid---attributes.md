@@ -1,41 +1,80 @@
+#### List if them all
+see bottom for more information
+* **v-current-entity.bind**
+* **v-collection.bind**
+* **v-grid-context**
+* **v-row-height**
+* **v-header-height**
+* **v-footer-height**
+* **v-resizable-headers**
+* **v-resize-also-rows**
+* **v-multi-select**
+* **v-sortable-headers**
+* **v-request-animation-frame**
+* **v-render-on-scrollbar-scroll**
+* **v-header-filter**
+* **v-header-filter-top**
+* **v-header-filter-not-to**
+* **v-sort-on-header-click**
+* **v-sort-not-on-header**
+* **v-row-on-draw**
+* **v-row-onclick**
+* **v-row-ondblclick**
+* **v-manual-sel**
+* **v-contextmenu**
+
+####Description on all:
+
 ###### **v-current-entity.bind**
- * mandatory, link you inputs etc to this
+* _**mandatory**_
+* link you inputs etc to this
 
 ###### **v-collection.bind**: 
-* mandatory, link you inputs etc to this
+* _**mandatory**_
+* link you inputs etc to this
 
 ###### **v-grid-context** 
-* optional, mandatory if you want to edit
+* _**mandatory**_
+* mandatory if you want to edit
 
 ###### **v-row-index** 
 * (not added yet) optional, supply index to use instead of grid adding one to keep control what ist displaying and not. and for selection
 
 ###### **v-row-height** 
-* optional, default 50
+* optional
+* default 50
 
 ###### **v-header-height** 
-* optional, default 0
+* optional
+* default 0
 
 ###### **v-footer-height** 
-* optional, default 0
+* optional
+* default 0
 
 ###### **v-resizable-headers** 
-* optional, default false
+* optional
+* default false
 
 ###### **v-resize-also-rows** 
-* optional, default false
+* optional
+* default false
 
 ###### **v-multi-select** 
-* optional, default none
+* optional
+* default none (false for single, true for multi)
 
 ###### **v-sortable-headers** 
-* optional, default false
+* optional
+* default false
 
 ###### **v-request-animation-frame** 
-* optional, default true
+* optional
+* default true
 
 ###### **v-render-on-scrollbar-scroll** 
-* optional, default true
+* optional
+* default true
 
 ###### **v-header-filter** 
 * optional
