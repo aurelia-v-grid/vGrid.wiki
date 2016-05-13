@@ -25,12 +25,12 @@ Welcome to the vGrid wiki!
    <v-grid-col v-col-width="100" v-col-attribute="age" v-col-header="Age"></v-grid-col>
 </v-grid>
       
-<input class="form-control input-sm" disabled.bind="!myCurrentEntity.__vGridKey" value.bind="myCurrentEntity.name">
-<input class="form-control input-sm" disabled.bind="!myCurrentEntity.__vGridKey" value.bind="myCurrentEntity.age">
+<input disabled.bind="!myCurrentEntity.__vGridKey" value.bind="myCurrentEntity.name">
+<input disabled.bind="!myCurrentEntity.__vGridKey" value.bind="myCurrentEntity.age">
 ```
 3: Add to the page.js:
 ``` javascript
-myCollection = [{name:person1, age:20},{name:person4, age:19},{name:person3, age:25}]; //collection
+myCollection = [{name:person1, age:20},{name:person4, age:19},{name:person3, age:25}];
 myCurrentEntity = {};   //current entity you link to inputs etc 
 myGrid = {};            //this is where you access inner functions etc/or set param's by code
 
