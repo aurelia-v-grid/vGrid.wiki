@@ -1,5 +1,4 @@
 Welcome to the vGrid wiki!
-**Still a lot left here..**
 
 [Demo](http://vegarringdal.github.io/vGrid/viewSlotsDemo001/)
 
