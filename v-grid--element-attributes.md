@@ -255,6 +255,34 @@ myGrid = {
 * default ""  
 * bind function "myRowDraw" where you can modify dummy data for display in row
 
+> page.js
+
+```javacsript
+//changes to collectionData will end up in you collection.. so stick to editing the "data" only
+//usefull if having a dummy column, need to set css colors etc
+onRowDraw (data, collectionData) {
+    if (data) {
+      if(data.number>100){
+        data.numberColor = "green";
+        data.numberFont = "normal";
+      } else {
+        data.numberColor = "lightgrey";
+        data.numberFont = "bold";
+      }
+    }
+  }
+```
+
+> page.html
+
+```html
+<v-grid>
+   v-row-on-draw="onRowDraw"
+   <v-grid-col v-col-width="80" v-col-attribute="number" v-col-header="Number" v-col-css="background-color:{{customColor}};font-weight:{{customFont}};"
+   ...(more attributes and <v-col></v-col)
+</v-grid>
+```
+
 
 
 ---
@@ -264,7 +292,26 @@ myGrid = {
 * default ""
 * bind function "myRowClick", returns data, row in main collection, and attribute
 
+> page.js
 
+```javacsript
+
+onRowClick (data) {
+    //returns object will contain:
+    //attribute : name of attibute
+    //data: row data of collection
+    //row: row number
+  }
+```
+
+> page.html
+
+```html
+<v-grid>
+   v-row-onclick="onRowClick"
+   ...(more attributes and <v-col></v-col)
+</v-grid>
+```
 
 ---
 
