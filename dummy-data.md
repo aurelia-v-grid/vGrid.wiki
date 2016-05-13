@@ -1,6 +1,6 @@
 Ive included a dummy data generator that can be used with the grid.
 
-```
+```javascript
 //import it on page/component, inject it, and call generator
 
 import {dummyDataGenerator} from 'data/dummyDataGenerator'
