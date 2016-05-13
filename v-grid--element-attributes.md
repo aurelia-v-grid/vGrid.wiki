@@ -2,7 +2,7 @@
 Click on to go to description
 * [v-current-entity.bind](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-current-entitybind)
 * [v-collection.bind](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-collectionbind)
-* [v-grid-context.bind](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-grid-context)
+* [v-grid-context.bind](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-grid-contextbind)
 * [v-row-height](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-row-height)
 * [v-header-height](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-header-height)
 * [v-footer-height](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-footer-height)
@@ -124,7 +124,8 @@ lockBtn(){
 > page.js
 
 ```javacsript
-//this can be set 2 places, if this is set here the value will override what ever is in the html
+//this can be set 2 places, html and  in gridcontext
+//if this is set here the value will override what ever is in the html
 myGrid = {
    configRowHeight:50
 };
@@ -148,25 +149,6 @@ myGrid = {
 * default 0
 * sets the height of the header
 
-> page.js
-
-```javacsript
-//this can be set 2 places, if this is set here the value will override what ever is in the html
-myGrid = {
-   configHeaderHeight:50
-};
-```
-
-> page.html
-
-```html
-<v-grid>
-   v-header-height="50"
-   v-grid-context.bind="myGrid"
-   ...(more attributes and <v-col></v-col)
-</v-grid>
-```
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
 
 ---
 
@@ -175,24 +157,7 @@ myGrid = {
 * default 0
 * sets the height of the footer
 
-> page.js
 
-```javacsript
-//this can be set 2 places, if this is set here the value will override what ever is in the html
-myGrid = {
-   configFooterHeight:50
-};
-```
-
-> page.html
-
-```html
-<v-grid>
-   v-footer-height="50"
-   v-grid-context.bind="myGrid"
-   ...(more attributes and <v-col></v-col)
-</v-grid>
-```
 
 ---
 
@@ -200,7 +165,6 @@ myGrid = {
 * optional
 * default false
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
 
 ---
 
@@ -208,7 +172,7 @@ myGrid = {
 * optional
 * default false
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -216,7 +180,7 @@ myGrid = {
 * optional
 * default none (false for single, true for multi)
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -224,7 +188,7 @@ myGrid = {
 * optional
 * default false
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -232,7 +196,7 @@ myGrid = {
 * optional
 * default true
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -240,7 +204,7 @@ myGrid = {
 * optional
 * default true
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -248,7 +212,7 @@ myGrid = {
 * optional
 * default false
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -256,7 +220,7 @@ myGrid = {
 * optional
 *default true
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -265,7 +229,7 @@ myGrid = {
 * default ""  
 * sample:"attribute1,attribute2"
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -273,7 +237,7 @@ myGrid = {
 * optional
 * default false
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -282,7 +246,7 @@ myGrid = {
 * default ""  
 * sample:"attribute1,attribute2"
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -291,7 +255,7 @@ myGrid = {
 * default ""  
 * bind function "myRowDraw" where you can modify dummy data for display in row
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -300,7 +264,7 @@ myGrid = {
 * default ""
 * bind function "myRowClick", returns data, row in main collection, and attribute
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -309,7 +273,7 @@ myGrid = {
 * default ""
 * bind function "myRowDblClick", returns data, row in main collection, and attribute
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -320,7 +284,7 @@ myGrid = {
 * to use this set fist column like this (code block under) to be able to control it.
 * ```<v-grid-col v-col-width="50" v-col-type="selection"></v-grid-col>```
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
@@ -329,6 +293,6 @@ myGrid = {
 * adds context menu to header where you can set other filter/clear filter
 * adds context menu to cell, when grid is in edit mode you can right click on focused cell and copy cell value, and paste int into many rows
 
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
