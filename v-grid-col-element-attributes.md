@@ -24,6 +24,7 @@ Click on to go to description
 
 #### **v-col-header**
 * optional
+* text in header label
 
 ---
 
@@ -36,12 +37,16 @@ Click on to go to description
 #### **v-col-read-only**
 * optional
 * default false
+* with this set to true you will not ba able to edit row in grid even if in edit mode
+* this will not stop anyone for editing in a input if linked to current entity
+* this also stopes the context menu part hwre you can copy/past values to 1 column over several rows
 
 ---
 
 #### **v-col-css**
 * optional
 * need to use mustache tag if binding to collection data {{something}}
+* see on row draw event under ```<v-grid>``` for sample
 
 ---
 
@@ -49,6 +54,7 @@ Click on to go to description
 * optional
 * default "" <- text
 * types : checkbox, selection, image
+* see manual selection under ```<v-grid>``` for sample on type "selection"
 
 ---
 
@@ -61,6 +67,16 @@ Click on to go to description
 * optional
 * default false
 * starts filtering on key press if enables/set to true
+* "="  equal
+* "<=" less than or equal to
+* ">=" greater than or equal to
+* "<" less than
+* ">" greater than
+* "*" contains
+* "!=" not equal to
+* "!*" does not contain
+* "*=" begin with
+* "=*" end with
 
 ---
 
