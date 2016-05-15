@@ -5,7 +5,7 @@
 
 #### How to use: (no plugin yet):
 
-1: Copy the files under vgrid folder to you src folder, and move font to styles folder
+1: Copy the vgrid folder to your src folder, and move font to styles folder (if your not using webpack)
 
 2: Add this to main.js
 ```
