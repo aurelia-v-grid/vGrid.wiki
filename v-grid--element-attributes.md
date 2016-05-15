@@ -28,7 +28,7 @@ Click on to go to description
 
 ---
 
-###### **v-current-entity.bind**
+#### **v-current-entity.bind**
 * _**mandatory**_
 * link your inputs to this
 * do not try and set the data your self, the grid will do this
@@ -51,11 +51,11 @@ myCurrentEntity = {};
 
 <input disabled.bind="!myCurrentEntity.index" value.bind="myCurrentEntity.name">
 ```
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
-###### **v-collection.bind**: 
+#### **v-collection.bind**: 
 * _**mandatory**_
 * bind to your collection
 * must be object array
@@ -77,11 +77,11 @@ myCollection = [{name:"Will", age:18}, {name:"Jane", age:19}];
    ...(more attributes and <v-col></v-col)
 </v-grid>
 ```
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
-###### **v-grid-context.bind** 
+#### **v-grid-context.bind** 
 * _**mandatory**_
 * mandatory if you want to edit
 * under myGrid.ctx are the grid context/utility function
@@ -111,11 +111,11 @@ lockBtn(){
    ...(more attributes and <v-col></v-col)
 </v-grid>
 ```
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
-###### **v-row-height** 
+#### **v-row-height** 
 * optional
 * default 50
 * sets the height on a row
@@ -140,11 +140,11 @@ myGrid = {
    ...(more attributes and <v-col></v-col)
 </v-grid>
 ```
-[to top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+
 
 ---
 
-###### **v-header-height** 
+#### **v-header-height** 
 * optional
 * default 0
 * sets the height of the header
@@ -152,7 +152,7 @@ myGrid = {
 
 ---
 
-###### **v-footer-height** 
+#### **v-footer-height** 
 * optional
 * default 0
 * sets the height of the footer
@@ -161,14 +161,14 @@ myGrid = {
 
 ---
 
-###### **v-resizable-headers** 
+#### **v-resizable-headers** 
 * optional
 * default false
 
 
 ---
 
-###### **v-resize-also-rows** 
+#### **v-resize-also-rows** 
 * optional
 * default false
 
@@ -176,7 +176,7 @@ myGrid = {
 
 ---
 
-###### **v-multi-select** 
+#### **v-multi-select** 
 * optional
 * default none (false for single, true for multi)
 
@@ -184,7 +184,7 @@ myGrid = {
 
 ---
 
-###### **v-sortable-headers** 
+#### **v-sortable-headers** 
 * optional
 * default false
 
@@ -192,7 +192,7 @@ myGrid = {
 
 ---
 
-###### **v-request-animation-frame** 
+#### **v-request-animation-frame** 
 * optional
 * default true
 
@@ -200,7 +200,7 @@ myGrid = {
 
 ---
 
-###### **v-render-on-scrollbar-scroll** 
+#### **v-render-on-scrollbar-scroll** 
 * optional
 * default true
 
@@ -208,7 +208,7 @@ myGrid = {
 
 ---
 
-###### **v-header-filter** 
+#### **v-header-filter** 
 * optional
 * default false
 
@@ -216,7 +216,7 @@ myGrid = {
 
 ---
 
-###### **v-header-filter-top** 
+#### **v-header-filter-top** 
 * optional
 *default true
 
@@ -224,7 +224,7 @@ myGrid = {
 
 ---
 
-###### **v-header-filter-not-to** 
+#### **v-header-filter-not-to** 
 * optional
 * default ""  
 * sample:"attribute1,attribute2"
@@ -233,7 +233,7 @@ myGrid = {
 
 ---
 
-###### **v-sort-on-header-click** 
+#### **v-sort-on-header-click** 
 * optional
 * default false
 
@@ -241,7 +241,7 @@ myGrid = {
 
 ---
 
-###### **v-sort-not-on-header** 
+#### **v-sort-not-on-header** 
 * optional
 * default ""  
 * sample:"attribute1,attribute2"
@@ -250,7 +250,7 @@ myGrid = {
 
 ---
 
-###### **v-row-on-draw** 
+#### **v-row-on-draw** 
 * optional 
 * default ""  
 * bind function "myRowDraw" where you can modify dummy data for display in row
@@ -287,7 +287,7 @@ onRowDraw (data, collectionData) {
 
 ---
 
-###### **v-row-onclick** 
+#### **v-row-onclick** 
 * optional
 * default ""
 * bind function "myRowClick", returns data, row in main collection, and attribute
@@ -315,7 +315,7 @@ onRowClick (data) {
 
 ---
 
-###### **v-row-ondblclick** 
+#### **v-row-ondblclick** 
 * optional
 * default ""
 * bind function "myRowDblClick", returns data, row in main collection, and attribute
@@ -324,7 +324,7 @@ onRowClick (data) {
 
 ---
 
-###### **v-manual-sel** 
+#### **v-manual-sel** 
 * optional
 * default "false"
 * this disable selection with on row click. 
@@ -335,7 +335,7 @@ onRowClick (data) {
 
 ---
 
-###### **v-contextmenu** 
+#### **v-contextmenu** 
 * optional, default "true"
 * adds context menu to header where you can set other filter/clear filter
 * adds context menu to cell, when grid is in edit mode you can right click on focused cell and copy cell value, and paste int into many rows
