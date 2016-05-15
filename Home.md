@@ -1,4 +1,6 @@
-Welcome to the vGrid wiki!
+## ```<v-grid>``` Wiki.
+
+---
 
 ####[Demo](http://vegarringdal.github.io/vGrid/viewSlotsDemo001/)
 
@@ -43,7 +45,7 @@ myGrid = {};            //this is where you access inner functions etc/or set pa
 * [```<v-grid>```](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
 * [```<v-grid-col>```](https://github.com/vegarringdal/vGrid/wiki/v-grid-col-element-attributes)
 * [Dummydata for testing](https://github.com/vegarringdal/vGrid/wiki/dummy-data)
-* [using with webpack](https://github.com/vegarringdal/vGrid/wiki/webpack)
+* [Using with webpack](https://github.com/vegarringdal/vGrid/wiki/webpack)
 
 
 ----
