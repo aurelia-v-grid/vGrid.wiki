@@ -1,6 +1,3 @@
-## ```<v-grid>``` Wiki.
-
----
 
 ####[Demo](http://vegarringdal.github.io/vGrid/viewSlotsDemo001/)
 
