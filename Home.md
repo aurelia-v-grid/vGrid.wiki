@@ -1,10 +1,10 @@
 Welcome to the vGrid wiki!
 
-[Demo](http://vegarringdal.github.io/vGrid/viewSlotsDemo001/)
+####[Demo](http://vegarringdal.github.io/vGrid/viewSlotsDemo001/)
 
 ---
 
-###### How to use: (no plugin yet):
+#### How to use: (no plugin yet):
 
 1: Copy the files under vgrid folder to you src folder, and move font to styles folder
 
@@ -38,7 +38,17 @@ myGrid = {};            //this is where you access inner functions etc/or set pa
 
 ----
 
-###### More info
+#### More information
+
+* [```<v-grid>```](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes)
+* [```<v-grid-col>```](https://github.com/vegarringdal/vGrid/wiki/v-grid-col-element-attributes)
+* [Dummydata for testing](https://github.com/vegarringdal/vGrid/wiki/dummy-data)
+* [using with webpack](https://github.com/vegarringdal/vGrid/wiki/webpack)
+
+
+----
+
+###### Icons used
 Using som icons/classes from bootstrap:
 
 Included used classes/icons, no need to install bootstrap for it to work, huge thanks to http://glyphicons.com/ for giving bootstrap those amazing icons
