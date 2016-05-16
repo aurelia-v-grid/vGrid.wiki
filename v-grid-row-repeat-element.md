@@ -1,4 +1,4 @@
-### How ```<v-grid-col-repeat>``` works
+### How ```<v-grid-row-repeat>``` works
 
 * This is for repeating html only, no headers or filters
 * The row context contains a property "currentEntityRef" that is ref to collection row. Thats the one you update
@@ -51,7 +51,7 @@ export class sample01 {
         v-collection.bind=myCollection
         v-grid-context.bind=myGrid>
 
-        <v-grid-col-repeat>
+        <v-grid-row-repeat>
 
           <div class="col-md-5">
             <form class="form-horizontal">
@@ -80,7 +80,7 @@ export class sample01 {
           <div class="col-md-2">
             <button style="height:50px;width:100px" click.trigger="cancelClickBtn($this)">cancel</button>
           </div>
-        </v-grid-col-repeat>
+        </v-grid-row-repeat>
 
       </v-grid>
 
