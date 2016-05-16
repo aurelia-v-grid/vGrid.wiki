@@ -52,34 +52,35 @@ export class sample01 {
         v-grid-context.bind=myGrid>
 
         <v-grid-row-repeat>
-
-          <div class="col-md-5">
-            <form class="form-horizontal">
-              <div class="form-group">
-                <label class="col-sm-2 control-label">Name</label>
-                <div class="col-sm-6">
-                  <input class="form-control input-sm" disabled.bind="!editable"
-                         value.bind="name">
-                </div>
+          <template>
+              <div class="col-md-5">
+                <form class="form-horizontal">
+                  <div class="form-group">
+                    <label class="col-sm-2 control-label">Name</label>
+                    <div class="col-sm-6">
+                      <input class="form-control input-sm" disabled.bind="!editable"
+                             value.bind="name">
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label class="col-sm-2 control-label">country</label>
+                    <div class="col-sm-6">
+                      <input class="form-control input-sm" disabled.bind="!editable"
+                             value.bind="country">
+                    </div>
+                  </div>
+                </form>
               </div>
-              <div class="form-group">
-                <label class="col-sm-2 control-label">country</label>
-                <div class="col-sm-6">
-                  <input class="form-control input-sm" disabled.bind="!editable"
-                         value.bind="country">
-                </div>
+              <div class="col-md-2">
+                <button style="height:50px;width:100px" click.trigger="editClickBtn($this)">edit</button>
               </div>
-            </form>
-          </div>
-          <div class="col-md-2">
-            <button style="height:50px;width:100px" click.trigger="editClickBtn($this)">edit</button>
-          </div>
-          <div class="col-md-2">
-            <button style="height:50px;width:100px" click.trigger="saveClickBtn($this)">save</button>
-          </div>
-          <div class="col-md-2">
-            <button style="height:50px;width:100px" click.trigger="cancelClickBtn($this)">cancel</button>
-          </div>
+              <div class="col-md-2">
+                <button style="height:50px;width:100px" click.trigger="saveClickBtn($this)">save</button>
+              </div>
+              <div class="col-md-2">
+                <button style="height:50px;width:100px" click.trigger="cancelClickBtn($this)">cancel</button>
+              </div>
+          </template>
         </v-grid-row-repeat>
 
       </v-grid>
