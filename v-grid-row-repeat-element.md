@@ -42,6 +42,8 @@ export class sample01 {
 
 > page.html
 
+* grid target browsers are chrome/ff, edge, but this will work in IE 11 if you skip ```<template>```
+
 ``` html
 <v-grid
         style="position:absolute;top:70px;bottom:0;right: 25px;left:25px"
