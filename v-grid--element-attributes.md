@@ -187,6 +187,7 @@ myGrid = {
 #### **v-sortable-headers** 
 * optional
 * default false
+* setting this to "true" enables drag/drop (move) columns.
 
 
 
