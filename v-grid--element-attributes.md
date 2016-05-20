@@ -341,6 +341,8 @@ onRowClick (data) {
 * adds context menu to header where you can set other filter/clear filter
 * adds context menu to cell, when grid is in edit mode you can right click on focused cell and copy cell value, and paste int into many rows
 
+---
+
 #### **v-loading-threshold** 
 * optional, default "-1"
 * adds a threshold to the loading screen when filtering or sorting, for instance if you have a small number of rows in your data then you will experience a flickering effect, the threshold will eliminate that.
