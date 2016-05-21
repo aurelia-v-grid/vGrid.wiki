@@ -1,6 +1,7 @@
 ### All utlity functions for ```<context>```
 Click on to go to description
 * [setEditMode](https://github.com/vegarringdal/vGrid/wiki/v-grid-context-functions#setEditMode)
+
 ---
 
 #### **setEditMode**
