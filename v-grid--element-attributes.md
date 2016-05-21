@@ -59,7 +59,7 @@ myCurrentEntity = {};
 * _**mandatory**_
 * bind to your collection
 * must be object array
-* grid will add 1 property "__vGridKey" to keep track of it when filtring/sorting/selection.
+* grid will add 1 property "__vGridKey" to keep track of it when filtering/sorting/selection.
 * when filtering/sorting it will not make changes to this collection but internal cloned array
 
 > page.js
@@ -85,6 +85,7 @@ myCollection = [{name:"Will", age:18}, {name:"Jane", age:19}];
 * _**mandatory**_
 * mandatory if you want to edit
 * under myGrid.ctx are the grid context/utility function
+####v-grid-context-functions
 
 > page.js
 
@@ -349,4 +350,3 @@ onRowClick (data) {
 
 
 ---
-
