@@ -85,8 +85,7 @@ myCollection = [{name:"Will", age:18}, {name:"Jane", age:19}];
 * _**mandatory**_
 * mandatory if you want to edit
 * under myGrid.ctx are the grid context/utility function
-####v-grid-context-functions
-
+* [```<v-grid-context-functions>```](https://github.com/vegarringdal/vGrid/wiki/v-grid-context-functions)
 > page.js
 
 ```javacsript
