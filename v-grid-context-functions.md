@@ -22,3 +22,21 @@ getData(){
      this.myGrid.ctx.setEditMode(true);
 }
 ```
+other usages
+
+```javascript
+//To open the grid for editing you will need to call the grid context 
+
+myGrid = {}; //v-grid-context.bind="myGrid"
+
+//to unlock grid for editing
+unlockBtn(){
+   this.myGrid.ctx.setEditMode(true)
+}
+
+//to lock grid for editing
+lockBtn(){
+   this.myGrid.ctx.setEditMode(false)
+}
+
+```
