@@ -2,6 +2,10 @@
 Click on to go to description
 
 * [setEditMode(true/false)](https://github.com/vegarringdal/vGrid/wiki/v-grid-context-functions#setEditMode)
+* [getEditMode()](https://github.com/vegarringdal/vGrid/wiki/v-grid-context-functions#geteditmode)
+* [redrawGrid()](https://github.com/vegarringdal/vGrid/wiki/v-grid-context-functions#redrawgrid)
+* [collectionChange()](https://github.com/vegarringdal/vGrid/wiki/v-grid-context-functions#collectionchange)
+* [selection functions](https://github.com/vegarringdal/vGrid/wiki/v-grid-context-functions#selection)
 
 
 
