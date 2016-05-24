@@ -7,6 +7,9 @@
 [`dummy data`](https://github.com/vegarringdal/vGrid/wiki/dummy-data)
 [`webpack`](https://github.com/vegarringdal/vGrid/wiki/webpack)
 [`demo`](https://github.com/vegarringdal/vGrid/wiki#demo)
+[`context functions`](https://github.com/vegarringdal/vGrid/wiki/v-grid-context-functions)
+
+
 
 
 
