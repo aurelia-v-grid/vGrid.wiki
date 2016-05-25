@@ -23,6 +23,9 @@ Click on to go to description
 * [v-manual-sel](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-manual-sel)
 * [v-contextmenu](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-contextmenu)
 * [v-loading-threshold](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-loading-threshold)
+* [v-event-onremotecall](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-event-onremotecall)
+* [v-remote-index](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-remote-index)
+
 
 ###Description on all:
 
@@ -347,6 +350,42 @@ onRowClick (data) {
 #### **v-loading-threshold** 
 * optional, default "-1"
 * adds a threshold to the loading screen when filtering or sorting, for instance if you have a small number of rows in your data then you will experience a flickering effect, the threshold will eliminate that.
+
+#### **v-event-onremotecall** 
+* optional, default undefined
+* add name of function in partent to grid(page) to control sort/queries and send them to remote server
+* this will be called every time someone filters or sorts by click on header
+
+> page.js
+
+```javacsript
+
+//v-event-onremotecall="callRemoteServer"
+
+callRemoteServer(filterArray, orderByArray, callback){
+    //code inside function is just taken from my demo, only thing to notice here is that I call the callback function with new array
+    if(filterArray){
+      this.remoteData.offset = 0;
+    }
+
+    this.remoteData.createOrderByString(orderByArray);
+    this.remoteData.createQueryString(filterArray);
+    
+    this.remoteData.getData()
+      .then((data)=>{
+        this.setpager();
+        callback(data);
+      }).catch((err)=>{
+        console.error(err);
+        callback([]);
+      });
+  }
+```
+
+
+#### **v-remote-index** 
+* optional, by default the grid added internal uuid
+* add this if you want to try and keep selection intact with remote data, set the propertyname of the ID/UUID, must be unique, if its misssing data(null/undefined), the grid will add 1
 
 
 ---
