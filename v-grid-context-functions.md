@@ -174,3 +174,37 @@ selection.setSelectedRows(indexArray)
 //same as above just in binded collection
 selection.setSelectedRowsMain(indexArray)
 ```
+
+
+#### **setLoadingOverlay**
+* usefull when dealing with remote data
+
+> page.js
+
+```javascript
+
+myGrid = {}; //v-grid-context.bind="myGrid"  in <vgrid>
+
+//turns it on
+this.myGrid.ctx.setLoadingOverlay(true) 
+
+//removed it
+this.myGrid.ctx.setLoadingOverlay(false) 
+
+```
+
+#### **keepFilterOnCollectionChange**
+* usefull when dealing with remote data
+
+> page.js
+
+```javascript
+
+myGrid = {}; //v-grid-context.bind="myGrid"  in <vgrid>
+
+//if you replace the "myCollection" binded but want to keep the sorting icons like they are, then call this before replacing the colelction.
+this.myGrid.ctx.keepFilterOnCollectionChange() 
+
+
+
+```
