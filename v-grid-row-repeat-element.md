@@ -44,7 +44,6 @@ export class sample01 {
 
 > page.html
 
-* grid target browsers are chrome/ff, edge, but this will work in IE 11 if you skip ```<template>```
 
 ``` html
 <v-grid
@@ -56,7 +55,7 @@ export class sample01 {
         v-grid-context.bind=myGrid>
 
         <v-grid-row-repeat>
-          <template>
+
               <div class="col-md-5">
                 <form class="form-horizontal">
                   <div class="form-group">
@@ -84,7 +83,6 @@ export class sample01 {
               <div class="col-md-2">
                 <button style="height:50px;width:100px" click.trigger="cancelClickBtn($this)">cancel</button>
               </div>
-          </template>
         </v-grid-row-repeat>
 
       </v-grid>
