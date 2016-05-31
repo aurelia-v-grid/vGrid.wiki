@@ -1,7 +1,7 @@
 ### How ```<v-grid-row-repeat>``` works
 
 * This element is used for repeating html in rows only, not headers or filters
-* Each row is bound to the current object of the collection itself, so if your collection objects have a property `name` you can bind `name` directly, f.i. in string interpolation like so: `${name}`.
+* Each row is bound to the current object of the collection itself (tempRef or rowRef), so if your collection objects have a property `name` you can bind `xxx.name` directly (tempRef or rowRef), f.i. in string interpolation like so: `${xxx.name}`.
 * The object itself is also bound as a context object `rowRef` which you can use f.i. to bind to other attributes/elements which need the whole object.
 * If you want to update the current collection object you do this by changing that `rowRef`object.
 
