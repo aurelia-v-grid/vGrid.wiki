@@ -2,9 +2,9 @@
 
 * This element is used for repeating html in rows only, not headers or filters
 * Each row is bound to the current object of the collection itself, so if your collection objects have a property `name` you can bind `name` directly, f.i. in string interpolation like so: `${name}`.
-* The object itself is also bound as a context object `currentEntityRef` which you can use f.i. to bind to other attributes/elements which need the whole object.
-* If you want to update the current collection object you do this by changing that `currentEntityRef`object.
-* For input outside grid to be able to update row data you need to add the "v-attibutes-used" attribute (see sample)
+* The object itself is also bound as a context object `rowRef` which you can use f.i. to bind to other attributes/elements which need the whole object.
+* If you want to update the current collection object you do this by changing that `rowRef`object.
+
 
 
 
@@ -49,7 +49,6 @@ export class sample01 {
 <v-grid
         style="position:absolute;top:70px;bottom:0;right: 25px;left:25px"
         v-row-height="80"
-        v-attibutes-used="name,country"
         v-current-entity.bind=myCurrentEntity
         v-collection.bind=myCollection
         v-grid-context.bind=myGrid>
