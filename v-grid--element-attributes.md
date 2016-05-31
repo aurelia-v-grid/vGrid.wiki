@@ -7,21 +7,12 @@ Click on to go to description
 * [v-header-height](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-header-height)
 * [v-footer-height](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-footer-height)
 * [v-resizable-headers](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-resizable-headers)
-* [v-resize-also-rows](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-resize-also-rows)
 * [v-multi-select](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-multi-select)
 * [v-sortable-headers](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-sortable-headers)
-* [v-request-animation-frame](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-request-animation-frame)
-* [v-render-on-scrollbar-scroll](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-render-on-scrollbar-scroll)
-* [v-header-filter](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-header-filter)
-* [v-header-filter-top](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-header-filter-top)
-* [v-header-filter-not-to](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-header-filter-not-to)
-* [v-sort-on-header-click](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-sort-on-header-click)
-* [v-sort-not-on-header](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-sort-not-on-header)
 * [v-row-on-draw](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-row-on-draw)
 * [v-row-onclick](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-row-onclick)
 * [v-row-ondblclick](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-row-ondblclick)
 * [v-manual-sel](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-manual-sel)
-* [v-contextmenu](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-contextmenu)
 * [v-loading-threshold](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-loading-threshold)
 * [v-event-onremotecall](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-event-onremotecall)
 * [v-remote-index](https://github.com/vegarringdal/vGrid/wiki/v-grid--element-attributes#v-remote-index)
@@ -172,13 +163,6 @@ myGrid = {
 
 ---
 
-#### **v-resize-also-rows** 
-* optional
-* default false
-
-
-
----
 
 #### **v-multi-select** 
 * optional
@@ -197,63 +181,8 @@ myGrid = {
 
 ---
 
-#### **v-request-animation-frame** 
-* optional
-* default true
 
 
-
----
-
-#### **v-render-on-scrollbar-scroll** 
-* optional
-* default true
-
-
-
----
-
-#### **v-header-filter** 
-* optional
-* default false
-
-
-
----
-
-#### **v-header-filter-top** 
-* optional
-*default true
-
-
-
----
-
-#### **v-header-filter-not-to** 
-* optional
-* default ""  
-* sample:"attribute1,attribute2"
-
-
-
----
-
-#### **v-sort-on-header-click** 
-* optional
-* default false
-
-
-
----
-
-#### **v-sort-not-on-header** 
-* optional
-* default ""  
-* sample:"attribute1,attribute2"
-
-
-
----
 
 #### **v-row-on-draw** 
 * optional 
@@ -281,11 +210,7 @@ onRowDraw (data, collectionData) {
 > page.html
 
 ```html
-<v-grid>
-   v-row-on-draw="onRowDraw"
-   <v-grid-col v-col-width="80" v-col-attribute="number" v-col-header="Number" v-col-css="background-color:{{customColor}};font-weight:{{customFont}};"
-   ...(more attributes and <v-col></v-col)
-</v-grid>
+
 ```
 
 
@@ -295,27 +220,12 @@ onRowDraw (data, collectionData) {
 #### **v-row-onclick** 
 * optional
 * default ""
-* bind function "myRowClick", returns data, row in main collection, and attribute
+* bind function , returns data, row in main collection
 
 > page.js
 
 ```javacsript
 
-onRowClick (data) {
-    //returns object will contain:
-    //attribute : name of attibute
-    //data: row data of collection
-    //row: row number
-  }
-```
-
-> page.html
-
-```html
-<v-grid>
-   v-row-onclick="onRowClick"
-   ...(more attributes and <v-col></v-col)
-</v-grid>
 ```
 
 ---
@@ -340,12 +250,6 @@ onRowClick (data) {
 
 ---
 
-#### **v-contextmenu** 
-* optional, default "true"
-* adds context menu to header where you can set other filter/clear filter
-* adds context menu to cell, when grid is in edit mode you can right click on focused cell and copy cell value, and paste int into many rows
-
----
 
 #### **v-loading-threshold** 
 * optional, default "-1"
@@ -360,26 +264,6 @@ onRowClick (data) {
 
 ```javacsript
 
-//v-event-onremotecall="callRemoteServer"
-
-callRemoteServer(filterArray, orderByArray, callback){
-    //code inside function is just taken from my demo, only thing to notice here is that I call the callback function with new array
-    if(filterArray){
-      this.remoteData.offset = 0;
-    }
-
-    this.remoteData.createOrderByString(orderByArray);
-    this.remoteData.createQueryString(filterArray);
-    
-    this.remoteData.getData()
-      .then((data)=>{
-        this.setpager();
-        callback(data);
-      }).catch((err)=>{
-        console.error(err);
-        callback([]);
-      });
-  }
 ```
 
 
