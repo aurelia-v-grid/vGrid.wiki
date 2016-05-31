@@ -20,8 +20,8 @@
    v-current-entity.bind=myCurrentEntity
    v-collection.bind=myCollection
    v-grid-context.bind=myGrid>
-   <v-grid-col v-col-width="100" v-col-attribute="name" v-col-header="Name"></v-grid-col>
-   <v-grid-col v-col-width="100" v-col-attribute="age" v-col-header="Age"></v-grid-col>
+   <v-grid-col width="100" attribute="name" header="Name"></v-grid-col>
+   <v-grid-col width="100" attribute="age" header="Age"></v-grid-col>
 </v-grid>
       
 <input disabled.bind="!myCurrentEntity.__vGridKey" value.bind="myCurrentEntity.name">
