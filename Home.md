@@ -1,7 +1,6 @@
-
-####[Demo](http://vegarringdal.github.io/vGrid/demo/)
+9 June- 2016
+####[New home under aurelia toolkit](https://github.com/aurelia-ui-toolkits/aurelia-v-grid)
 
 ---
 
-#### How to use:[docs](https://www.gitbook.com/book/vegarringdal/v-grid-dev/details)
 
